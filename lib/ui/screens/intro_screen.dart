@@ -128,7 +128,7 @@ class _IntroScreenState extends State<IntroScreen> {
 
 
                   Expanded(
-                    child: OutlinedButton(
+                    child: ElevatedButton(
                       onPressed: _currentPage < _pages.length - 1
                           ? _nextPage
                           : () => Navigator.pushReplacementNamed(
